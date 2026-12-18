@@ -20,3 +20,9 @@ npm i
 npm run build
 npm run start
 ```
+
+### Restart Server
+If you run the above scripts you will have a running server. To close the server press ctrl + c and to restart the server type **npm run start**
+
+### File location
+All Files shared with your device will be available in server/shared
