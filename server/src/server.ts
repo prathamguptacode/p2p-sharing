@@ -1,8 +1,10 @@
 import express from "express"
 import recieve from "./routes/recieve"
 import { getLocalIPv4Addresses } from "./network/ip"
+import cors from "cors"
 
 const app = express()
+app.use(cors())
 
 app.get("/", (req, res) => res.json({ message: "Hello World! welcome to p2p" }))
 app.use(recieve)
