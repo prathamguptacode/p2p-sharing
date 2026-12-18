@@ -27,3 +27,6 @@ If you run the above scripts you will have a running server. To close the server
 ### File location:
 All Files shared with your device will be available in server/shared.
 
+
+## To upload files at high speed
+Go to https://prathamguptacode.github.io/p2p-sharing/ and ping the server url
