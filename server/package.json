@@ -10,7 +10,7 @@
     "dev": "tsx --watch ./src/server.ts",
     "build": "tsc && tsc-alias",
     "start": "node ./dist/server.js",
-    "start-pm2": "pm2 start ./dist/server.js --name ct-server-production"
+    "start-pm2": "pm2 start ./dist/server.js --name p2p-sharing-server"
   },
   "dependencies": {
     "cors": "^2.8.6",
