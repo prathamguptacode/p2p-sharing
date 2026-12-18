@@ -1,17 +1,20 @@
 # p2p-sharing
 share b/w your local devices at great speed
 
-To deploy the server to receive files at high speed
+##Run the server to receive files at high speed
 
 Install node js from https://nodejs.org/en/download
 
-Automatic:
+
+###Automatic:
 ```
-curl https://github.com/prathamguptacode/p2p-sharing/blob/main/script.sh | bash
+curl https://raw.githubusercontent.com/prathamguptacode/p2p-sharing/refs/heads/main/script.sh | bash
 ```
 
-Manual:
+###Manual:
 ```
+git clone https://github.com/prathamguptacode/p2p-sharing
+cd p2p-sharing/
 cd server/
 npm i 
 npm run build
