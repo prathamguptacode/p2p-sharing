@@ -1,4 +1,4 @@
-!/bin/bash
+#!/bin/bash
 
 git clone https://github.com/prathamguptacode/p2p-sharing.git
 cd p2p-sharing/
