@@ -6,5 +6,6 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 4000
-  }
+  },
+  base: "/p2p-sharing/"
 })
